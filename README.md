@@ -1,4 +1,4 @@
-# ⚽ Fútbol Analytica — Live Football Dashboard
+# Fútbol Analytica — Live Football Dashboard
 
 Dashboard web que muestra los partidos de fútbol del día en vivo, con estado (programado / en vivo / finalizado) y un buscador para filtrar por liga o país. Es una página estática, sin backend: todo corre en el navegador.
 
@@ -57,7 +57,7 @@ Simplemente abre `index.html` en tu navegador. También puedes servirlo con un s
 npx serve .
 ```
 
-## ⚠️ Nota de seguridad
+## Nota de seguridad
 
 La API Key está escrita directamente en el código fuente (`app.js` y `prueba_api.js`), lo que significa que queda expuesta públicamente en este repositorio. Si vas a reutilizar o compartir este proyecto:
 
