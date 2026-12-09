@@ -68,4 +68,4 @@ La API Key está escrita directamente en el código fuente (`app.js` y `prueba_a
 
 - El plan gratuito de apifootball.com limita qué ligas y qué volumen de datos se pueden consultar; en ese plan pueden no aparecer todas las ligas o partidos.
 - No hay backend ni caché: cada carga de la página vuelve a consultar la API directamente desde el navegador.
-- El botón "Ver Análisis Estadístico" en cada tarjeta es solo visual por ahora, sin funcionalidad implementada.
+- El botón "Ver Análisis Estadístico" en cada tarjeta es solo visual por ahora.
