@@ -39,6 +39,25 @@
 
     </main>
 
+    <div id="modal-estadisticas" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-800 border border-slate-700 w-full max-w-2xl rounded-2xl shadow-2xl flex flex-col max-h-[85vh]">
+            
+            <div class="p-6 border-b border-slate-700 flex justify-between items-center">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Comparativa de Rendimiento</h3>
+                    <p id="modal-equipos" class="text-slate-400 text-xs mt-1">Local vs Visitante</p>
+                </div>
+                <button onclick="cerrarModal()" class="text-slate-400 hover:text-white bg-slate-700/50 hover:bg-slate-700 p-2 rounded-lg transition-colors cursor-pointer">
+                    ✕
+                </button>
+            </div>
+
+            <div id="modal-cuerpo" class="p-6 overflow-y-auto space-y-6"></div>
+            
+        </div>
+    </div>
+
     <script src="app.js"></script>
+    <script src="estadisticas.js"></script>
 </body>
 </html>

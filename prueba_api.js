@@ -38,7 +38,7 @@ async function probarConexion() {
         }
 
         // Mostramos los primeros 10 partidos que vengan en la lista
-        datos.slice(0, 20).forEach((partido, indice) => {
+        datos.slice(0, 50).forEach((partido, indice) => {
             console.log(`${indice + 1}. [${partido.league_name} - ${partido.country_name}]`);
             console.log(`${partido.match_hometeam_name} vs ${partido.match_awayteam_name}`);
             console.log(`Hora: ${partido.match_time} | Estado: ${partido.match_status}`);
